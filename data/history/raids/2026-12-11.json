@@ -1,13 +1,13 @@
 {
-  "state": "ongoing",
+  "state": "ended",
   "startTime": "20261211T070000.000Z",
   "endTime": "20261214T070000.000Z",
-  "capitalTotalLoot": 319606,
+  "capitalTotalLoot": 322156,
   "raidsCompleted": 5,
-  "totalAttacks": 107,
+  "totalAttacks": 108,
   "enemyDistrictsDestroyed": 34,
-  "offensiveReward": 0,
-  "defensiveReward": 0,
+  "offensiveReward": 145,
+  "defensiveReward": 166,
   "members": [
     {
       "tag": "#2VQ90UVU",
@@ -116,10 +116,10 @@
     {
       "tag": "#QYQPGJ8PL",
       "name": "xS4MU3Lx",
-      "attacks": 5,
+      "attacks": 6,
       "attackLimit": 5,
       "bonusAttackLimit": 1,
-      "capitalResourcesLooted": 16414
+      "capitalResourcesLooted": 18964
     },
     {
       "tag": "#LLGVJURJ",
@@ -1378,7 +1378,7 @@
           "medium": "https://api-assets.clashofclans.com/badges/200/F9P8fCOJtIhgOLe9OYQuYl5_8DwvjVVZmC0-SQ-uYoA.png"
         }
       },
-      "attackCount": 8,
+      "attackCount": 9,
       "districtCount": 8,
       "districtsDestroyed": 2,
       "districts": [
@@ -1494,10 +1494,20 @@
           "id": 70000006,
           "name": "Golem Quarry",
           "districtHallLevel": 3,
-          "destructionPercent": 0,
+          "destructionPercent": 40,
           "stars": 0,
-          "attackCount": 0,
-          "totalLooted": 0
+          "attackCount": 1,
+          "totalLooted": 2550,
+          "attacks": [
+            {
+              "attacker": {
+                "tag": "#QYQPGJ8PL",
+                "name": "xS4MU3Lx"
+              },
+              "destructionPercent": 40,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": 70000007,
